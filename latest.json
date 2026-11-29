@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-28T20:15:38Z",
+  "observed_at": "2026-11-29T07:38:54Z",
   "status": "alarm",
   "log_url": "https://burnledger.io",
   "entries": 81,
@@ -7,8 +7,8 @@
   "anchor": "none",
   "status_issuances": null,
   "runner_environment": "github-hosted",
-  "run_url": "https://github.com/fdflabs/burnledger/actions/runs/46185373707",
+  "run_url": "https://github.com/fdflabs/burnledger/actions/runs/46238906630",
   "witness_exit": 1,
   "interval_seconds": 21600,
-  "stale_after": "2026-11-29T14:15:38Z"
+  "stale_after": "2026-11-30T01:38:54Z"
 }
